@@ -1,0 +1,1 @@
+HELP NUMBER @@##**1*(844) 247 1987**##Dell scanner helpline phone number //Dell scanner customer service phone number **Dell scanner customer support telephone number
